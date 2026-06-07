@@ -1,0 +1,15 @@
+node_modules
+dist
+release
+test-results
+run-logs
+playwright-report
+.cache
+.vite
+coverage
+*.log
+*.zip
+.env
+.env*
+!.env.example
+*.tsbuildinfo
